@@ -1,48 +1,59 @@
-# Hi there, I'm Wildan Ahyan Daffa Rifqy Prasetyo 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Wildan%20Ahyan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Full-Stack%20Web%20Developer&descAlignY=55" alt="Header banner" width="100%" />
+</p>
 
-A passionate **Software Engineering (Rekayasa Perangkat Lunak)** student at **SMK Telkom Malang**. I love building web applications, exploring modern technologies, and solving problems through code.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;SMK+Telkom+Malang;Building+with+Next.js+%26+NestJS;Keep+learning%2C+keep+coding" alt="Typing animation" />
+</p>
 
----
+## 👋 About Me
 
-## 🚀 About Me
+Hi! I'm **Wildan Ahyan Daffa Rifqy Prasetyo**, a Software Engineering (Rekayasa Perangkat Lunak) student at **SMK Telkom Malang**. I enjoy turning ideas into web applications, from clean user interfaces to well-structured APIs and databases.
 
-- 🏫 **Education:** Student at SMK Telkom Malang, majoring in Software Engineering.
-- 💻 **Core Focus:** Full-Stack Web Development.
-- ⚡ **Fun Fact:** When I'm not coding, I enjoy playing guitar, listening to music, and working on creative DIY upcycling projects.
+```ts
+const wildan = {
+  education: "SMK Telkom Malang - Software Engineering",
+  focus: "Full-Stack Web Development",
+  frontend: ["Next.js", "React", "Tailwind CSS"],
+  backend: ["NestJS", "Node.js", "Express.js"],
+  hobbies: ["Playing guitar", "Music", "DIY upcycling"],
+};
+```
 
----
+## 🛠️ Tech Stack
 
-## 🛠️ Tech Stack & Tools
+**Frontend**
 
-### Frontend Development
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,ts,js,html,css" alt="Frontend stack" />
 
-### Backend Development
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+**Backend & Database**
 
-### Tools & OS
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44D26?style=for-the-badge&logo=git&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,prisma,mysql" alt="Backend stack" />
 
----
+**Tools & OS**
+
+<img src="https://skillicons.dev/icons?i=git,github,ubuntu,vscode,postman" alt="Tools" />
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wildanahyan08-art&show_icons=true&theme=radical" alt="Wildan's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=wildanahyan08-art&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wildanahyan08-art&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=wildanahyan08-art&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
 ## 📫 Connect with Me
 
-Let's connect and build something awesome together!
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:your.email@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@gmail.com)
+<p align="center"><i>"Keep learning, keep coding, and keep innovating." ✨</i></p>
 
-"Keep learning, keep coding, and keep innovating." ✨
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer" alt="Footer banner" width="100%" />
+</p>
