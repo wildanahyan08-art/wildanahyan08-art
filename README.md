@@ -55,7 +55,7 @@ A backend for a job application platform where companies post positions and appl
 
 `NestJS` `Prisma` `MySQL`
 
-🔗 [View Repository](https://github.com/wildanahyan08-art/YOUR_REPO_NAME)
+🔗 [View Repository](https://github.com/wildanahyan08-art?tab=repositories)
 
 ## 📊 GitHub Analytics
 
